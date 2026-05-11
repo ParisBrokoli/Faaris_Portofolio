@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+body{
+    font-family:'Inter',sans-serif;
+    overflow-x:hidden;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar{
+    width:6px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#94a3b8;
+    border-radius:20px;
+}
+
+/* NAVBAR */
+
+.glass-nav{
+    background:rgba(255,255,255,0.85);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid #e2e8f0;
+}
+
+/* TEXT */
+
+.text-gradient{
+    background:linear-gradient(
+        135deg,
+        #2563eb,
+        #7c3aed
+    );
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+/* SHADOW */
+
+.soft-shadow{
+    box-shadow:
+        0 10px 40px rgba(0,0,0,0.05);
+}
+
+/* PROJECT */
+
+.project-card{
+    transition:0.4s;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+}
+
+/* IMAGE */
+
+.project-card img{
+    object-fit:cover;
+    object-position:center;
+}
+
+/* CONTACT */
+
+.contact-card{
+    transition:0.3s;
+}
+
+.contact-card:hover{
+    transform:translateY(-5px);
+}
+
+/* BUTTON */
+
+.hero-btn a{
+    transition:0.3s;
+}
+
+.hero-btn a:hover{
+    transform:translateY(-3px);
+}
